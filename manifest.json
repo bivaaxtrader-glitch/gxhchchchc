@@ -1,0 +1,37 @@
+
+{
+  "short_name": "Hamproo",
+  "name": "Hamproo Trading Platform",
+  "icons": [
+    {
+      "src": "https://i.imghippo.com/files/mA4251YjM.jpg",
+      "sizes": "48x48",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "https://i.imghippo.com/files/mA4251YjM.jpg",
+      "sizes": "96x96",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "https://i.imghippo.com/files/mA4251YjM.jpg",
+      "sizes": "144x144",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "https://i.imghippo.com/files/mA4251YjM.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "https://i.imghippo.com/files/mA4251YjM.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#06090F",
+  "background_color": "#06090F",
+  "orientation": "portrait"
+}

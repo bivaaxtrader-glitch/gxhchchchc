@@ -1,0 +1,8 @@
+{
+  "name": "Copy of সেই",
+  "description": "A high-performance trading platform simulation matching the Binolla interface. Features smooth interactive candlestick charts and professional trading controls.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
